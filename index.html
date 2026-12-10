@@ -1,57 +1,102 @@
-<!DOCTYPE html><html lang=en><meta name=viewport content="width=device-width, initial-scale=1.0"><meta charset=UTF-8><title>Biljettstrejk 2027</title><link href=/frontend.20a57024.css rel=stylesheet><link href=/form.b40d2b39.css rel=stylesheet><script type=module src=/frontend.d1e45a98.js defer></script><script type=module src=/form.997d689e.js defer></script><script type=module src=/form.51e44663.js defer></script><meta charset=UTF-8><link href=/common-header.eea7456d.css rel=stylesheet><link rel=preload as=font href=/work-sans-normal-700.3905a7a4.woff2 crossorigin><link rel=preload as=font href=/work-sans-normal-600.532a17de.woff2 crossorigin><link rel=preload as=font href=/work-sans-normal-400.0d961603.woff2 crossorigin><link rel=preload as=font href=/work-sans-italic-600.9c4d9fc0.woff2 crossorigin><link rel=preload as=font href=/work-sans-italic-400.7125dec0.woff2 crossorigin><link rel=preload as=font href=/inknut-antiqua-normal-900.dc8791c1.woff2 crossorigin><link href=/common-header.69825cec.css rel=stylesheet><link rel=icon href=/favicon.a68afc35.ico sizes=32x32><link rel=icon href=/icon.a7d0b55e.svg type=image/svg+xml><link rel=text_logo_green_background href=/apple-touch-icon.76fe1737.png><body>
+<!DOCTYPE html><html lang="en"><head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Biljettstrejk 2027</title>
+    <link href="/frontend.61d3354a.css" type="text/css" rel="stylesheet">
+    <link href="/form.61b15170.css" type="text/css" rel="stylesheet">
+    <script type="module" src="/frontend.34df32e0.js" defer=""></script>
+    <script type="module" src="/form.68dc5513.js" defer=""></script>
+    <script type="module" src="/form.3c268c23.js" defer=""></script>
+    <!--
+The contents in this file will be included inside all <head> tags on the site.
+-->
+
+<meta charset="UTF-8">
+
+<link href="/common-header.a32b3fe1.css" type="text/css" rel="stylesheet">
+
+<link rel="preload" as="font" href="/work-sans-normal-700.68345fff.woff2" crossorigin="">
+<link rel="preload" as="font" href="/work-sans-normal-600.8c3620a5.woff2" crossorigin="">
+<link rel="preload" as="font" href="/work-sans-normal-400.d58aaf83.woff2" crossorigin="">
+<link rel="preload" as="font" href="/work-sans-italic-600.f0024b36.woff2" crossorigin="">
+<link rel="preload" as="font" href="/work-sans-italic-400.42bd28c7.woff2" crossorigin="">
+<link rel="preload" as="font" href="/inknut-antiqua-normal-900.821fb08d.woff2" crossorigin="">
+<link href="/common-header.d87d0efc.css" type="text/css" rel="stylesheet">
+
+<!-- favicons -->
+<link rel="icon" href="/favicon.824cf0c5.ico" sizes="32x32">
+<link rel="icon" href="/icon.e0ba90b5.svg" type="image/svg+xml">
+<link rel="text_logo_green_background" href="/apple-touch-icon.cd955c7e.png"><!-- 180×180 -->
+
+</head>
+<body>
     <nav>
-    <a class=primary-button href=/#join>Gå med</a>
-    <a class=secondary-button href=/#help-out data-visible=desktop>Hjälp till</a>
-    <a class=secondary-button href=/#why data-visible=desktop>Varför biljettstrejka?</a>
-    
-    <button id=hamburger class=hamburger type=button aria-label=Meny aria-controls=hamburger-container>
-        <div aria-hidden=true></div>
-        <div aria-hidden=true></div>
-        <div aria-hidden=true></div>
+    <a class="primary-button" href="/#join">Gå med</a>
+    <a class="secondary-button" href="/#help-out" data-visible="desktop">Hjälp till</a>
+    <a class="secondary-button" href="/#why" data-visible="desktop">Varför biljettstrejka?</a>
+    <!--<select
+        aria-label="Välj språk"
+        name="language"
+        class="language"
+        data-visible="desktop"
+    >
+        <option value="svenska" selected>Sv 🇸🇪</option>
+        <option value="english">En 🇬🇧</option>
+    </select>-->
+    <button id="hamburger" class="hamburger" type="button" aria-label="Meny" aria-controls="hamburger-container">
+        <div aria-hidden="true"></div>
+        <div aria-hidden="true"></div>
+        <div aria-hidden="true"></div>
     </button>
 
-    <div id=hamburger-container aria-live=polite>
-        <div class=hamburger-content>
-            <a href=/#help-out data-visible=mobile>Hjälp till</a>
-            <a href=/#why data-visible=mobile>Varför biljettstrejka?</a>
-            <a href=/#faq>FAQ</a>
-            <a href=https://www.instagram.com/biljettstrejk/ target=_blank>Instagram</a>
-            <a href=/#contact>Kontakt</a>
-            
+    <div id="hamburger-container" aria-live="polite">
+        <div class="hamburger-content">
+            <a href="/#help-out" data-visible="mobile">Hjälp till</a>
+            <a href="/#why" data-visible="mobile">Varför biljettstrejka?</a>
+            <a href="/#faq">FAQ</a>
+            <a href="https://www.instagram.com/biljettstrejk/" target="_blank">Instagram</a>
+            <a href="/#contact">Kontakt</a>
+            <!--<select
+                aria-label="Välj språk"
+                name="language"
+                class="language"
+                data-visible="mobile"
+            >
+                <option value="svenska" selected>Sv 🇸🇪</option>
+                <option value="english">En 🇬🇧</option>
+            </select>-->
         </div>
     </div>
 </nav>
-<div id=nav-overlay></div>
+<div id="nav-overlay"></div>
 
     <main>
-        <section id=start>
-            <div id=start-content-box>
+        <section id="start">
+            <div id="start-content-box">
                 <header>
-                    <div id=title-box>
-                        <h1 id=title>Nej till dyrare<br>SL-kort.</h1>
-                    </div>
+                    <h1 id="title">Nej till dyrare<br>SL-kort.</h1>
                 </header>
                 <h2>Behåll halva priset på SL-kortet.</h2>
                 <p>Efter nyår kommer trafikregionrådet Jakop Dalunde och det politiska styret i Region Stockholm chockhöja priset på SL-kortet. Vi vill stoppa fördubblingen och behålla halva priset på SL-kortet. Därför utlyser vi en ny biljettstrejk.</p>
-                <h3>Vi biljettstrejkar i MARS 2027.</h3>
+                <h2>Vi biljettstrejkar i MARS 2027.</h2>
                 <p>Så funkar det:</p>
                 <ul>
-                    <li><a href=/#join>Gå med</a> i bötesfonden</li>
+                    <li><a href="/#join">Gå med</a> i bötesfonden</li>
                     <li>Köp rabatterad biljett eller åk utan biljett från 1 mars</li>
                     <li>Vi betalar från bötesfonden om du får böter</li>
                 </ul>
             </div>
-            <div class=footer>
-                <div class=stripes aria-hidden=true></div>
-                <div class=footer-arrow>
-                    <div class=down-arrow aria-hidden=true style=margin-left:24px></div>
+            <div class="footer">
+                <div class="stripes" aria-hidden="true"></div>
+                <div class="footer-arrow">
+                    <div class="down-arrow" aria-hidden="true" style="margin-left: 24px"></div>
                 </div>
             </div>
         </section>
-        <section id=join>
-            <div id=main>
+        <section id="join">
+            <div id="main">
              <header>
-                 <h1 style=text-align:center>GÅ MED</h1>
+                 <h2>Gå med</h2>
              </header>
 
              <p>Det finns tre sätt att delta i biljettstrejken:</p>
@@ -64,72 +109,72 @@
 
              <p>Om du inte själv vill eller kan delta i biljettstrejken kan du stötta den genom att donera ett valfritt belopp till bötesfonden.</p>
             </div>
-            <div class=footer>
-                <div class=stripes aria-hidden=true></div>
-                <div class=footer-arrow>
-                    <div class=down-arrow style=margin-left:24px></div>
+            <div class="footer">
+                <div class="stripes" aria-hidden="true"></div>
+                <div class="footer-arrow">
+                    <div class="down-arrow" style="margin-left: 24px"></div>
                 </div>
             </div>
         </section>
-        <section id=help-out>
+        <section id="help-out">
             <header>
-                <h1>Hjälp till</h1>
+                <h2>Hjälp till</h2>
             </header>
-            <div id=help-out-content-box>
+            <div id="help-out-content-box">
                 <p>Om du vill hjälpa till med kampanjen finns det flera saker du kan göra.</p>
-                <h2 style=text-align:center>Prata med personer du känner</h2>
+                <h3>Prata med personer du känner</h3>
                 <p>Sprid kampanjen genom att prata med familj, vänner, bekanta, grannar, kollegor, osv och uppmuntra dem att vara med i mars.</p>
-                <h2 style=text-align:center>Följ och dela på Instagram</h2>
-                <p>Biljettstrejk 2027 har ett konto på <a href=https://www.instagram.com/biljettstrejk/ target=_blank>Instagram</a>. Följ och dela för att stödja kampanjen.</p>
-                <h2 style=text-align:center>Kampanja med oss</h2>
+                <h3>Följ och dela på Instagram</h3>
+                <p>Biljettstrejk 2027 har ett konto på <a href="https://www.instagram.com/biljettstrejk/" target="_blank">Instagram</a>. Följ och dela för att stödja kampanjen.</p>
+                <h3>Kampanja med oss</h3>
                 <p>Du är varmt välkommen att följa med oss när vi är ute på stan för att dela flygblad och sätta upp affischer. Kontakta oss för information om tider och platser.</p>
-                <h2 style=text-align:center>Kontakt</h2>
-                <p>Om du har frågor eller idéer är du välkommen att mejla oss: <a href=mailto:stockholm@alltatalla.se>stockholm@alltatalla.se</a></p>
+                <h3>Kontakt</h3>
+                <p>Om du har frågor eller idéer är du välkommen att mejla oss: <a href="mailto:stockholm@alltatalla.se">stockholm@alltatalla.se</a></p>
             </div>
-            <div class=footer>
-                <div class=stripes aria-hidden=true></div>
-                <div class=footer-arrow>
-                    <div class=down-arrow style=margin-left:24px></div>
+            <div class="footer">
+                <div class="stripes" aria-hidden="true"></div>
+                <div class="footer-arrow">
+                    <div class="down-arrow" style="margin-left: 24px"></div>
                 </div>
             </div>
         </section>
-        <section id=why>
+        <section id="why">
             <header>
-                <h1>Varför biljettstrejka?</h1>
+                <h2>Varför biljettstrejka?</h2>
             </header>
-            <div id=why-content-box>
-                <h2 style=text-align:center>Billigare SL-kort behövs</h2>
+            <div id="why-content-box">
+                <h3>Billigare SL-kort behövs</h3>
                 <p>SL-kortet är för dyrt. Så har det varit alldeles för länge. Priset på SL-kortet har gått upp mer än priset på bensin, mer än våra löner och mer än den generella prisutvecklingen i samhället. Samtidigt kämpar vi med att få pengarna att räcka till höga matpriser, hyror och räntor.</p>
                 <p>Det halverade biljettpriset gjorde stor skillnad för mångas ekonomi, resandet <u>ökade</u> och plankningen <u>minskade</u>. Trots detta så verkar vår vardagsekonomi inte beröra politiker nu när valrörelsen är över.</p>
-                <h2 style=text-align:center>Billigare SL-kort är möjligt</h2>
+                <h3>Billigare SL-kort är möjligt</h3>
                 <p>Vi låter oss inte luras att det som var möjligt månaderna innan valet inte längre är möjligt efter. Det enda som saknas är den politiska viljan och det är därför vi måste sätta press på dom med makten.</p>
-                <h2 style=text-align:center>Politikerna&nbsp;prioriterar <br>inte våra behov</h2>
+                <h3>Politikerna&nbsp;prioriterar <br>inte våra behov</h3>
                 <p>Våra politiker är bara intresserade av sänkta biljettpriser om det är som valfläsk.</p>
                 <p><b>För att politikerna ska behålla det halverade priset måste vi tvinga dem.</b></p>
                 <p><b>Våra biljettköp finansierar hälften av SL.</b></p>
                 <p><b>Det ger oss makt!</b></p>
                 <p>På arbetsplatsen kan vi strejka för bättre löner och villkor genom att gemensamt lägga ned arbetet. Det funkar eftersom det känns i arbetsgivarens plånbok.</p>
                 <p>Som resenärer kan vi strejka för billigare biljetter på liknande sätt genom att gemensamt vägra betala fullt pris. Om vi köper rabatterade biljetter kan vi åka som vanligt samtidigt som det slår mot politikernas budget. Då tvingar vi politikerna att sluta höja priset och skära ner på trafiken.</p>
-                <h2 style=text-align:center>Tillsammans kan vi vinna!</h2>
+                <h3>Tillsammans kan vi vinna!</h3>
                 <p>För att biljettstrejken ska fungera behöver vi vara många som hjälps åt. Tillsammans kan vi undvika SL:s kontrollanter, skydda varandra från böter och sätta press på politikerna. Alla krafter behövs – du som inte längre har råd med SL-kortet, du som har råd och kan betala lite extra till bötesfonden, och du som mest är arg på att politikerna inte prioriterar kollektivtrafiken.</p>
             </div>
-            <div class=footer>
-                <div class=stripes aria-hidden=true></div>
-                <div class=footer-arrow>
-                    <div class=down-arrow style=margin-left:24px></div>
+            <div class="footer">
+                <div class="stripes" aria-hidden="true"></div>
+                <div class="footer-arrow">
+                    <div class="down-arrow" style="margin-left: 24px"></div>
                 </div>
             </div>
         </section>
-        <section id=faq>
+        <section id="faq">
             <header>
-                <h1 style=text-align:center>Frågor och svar</h1>
+                <h2>Frågor och svar</h2>
             </header>
-            <div id=faq-content-box>
-                <h2 class=h3>När är biljettstrejken?</h2>
+            <div id="faq-content-box">
+                <h3>När är biljettstrejken?</h3>
                 <p>Under mars 2027. Du som har 30-dagarskort förnyar det med rabatterat pris någon gång i mars. Bötesfonden skyddar dig mot böter under alla de 30 dagarna, dvs som längst till 2 maj. Du som reser med enkelbiljett åker med rabatterat pris 1-31 mars. Om du åker utan biljett så gäller bötesfonden också 1-31 mars.</p>
                 <h3>Är det olagligt att biljettstrejka?</h3>
                 <p>Nej! Det är varken olagligt att åka med fel biljett eller att åka utan biljett. SL har bara rätt att ta ut en tilläggsavgift. Det regleras i
-                    <a href=https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-197767-om-tillaggsavgift-i-kollektiv_sfs-1977-67/ target=_blank>lagen om tilläggsavgift i kollektivtrafik.
+                    <a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-197767-om-tillaggsavgift-i-kollektiv_sfs-1977-67/" target="_blank">lagen om tilläggsavgift i kollektivtrafik.
                     </a>
                 </p>
                 <h3>Vad är en rabatterad biljett och hur köper jag den?</h3>
@@ -142,27 +187,28 @@
                 <ul>
                     <li>Om du får böter under strejken och är med i bötesfonden så betalar vi!</li>
                     <li>Du behöver bara ha gått med åtminstone en dag innan du fått din bot.</li>
-                    <li>Gå till <a href=/form>Anmäl bot</a>, fyll i dina uppgifter, bifoga en (tydlig!) bild på din bot och skicka. Efter att du betalat en självrisk på 100 kr så betalar vi boten åt dig!</li>
+                    <li>Gå till <a href="/form">Anmäl bot</a>, fyll i dina uppgifter, bifoga en (tydlig!) bild på din bot och skicka. Efter att du betalat en självrisk på 100 kr så betalar vi boten åt dig!</li>
                 </ul>
                 <h3>Kan jag stödja biljettstrejken utan att åka med rabatterad biljett?</h3>
                 <p>Ja! Det finns flera saker du kan göra. Du kan donera pengar till bötesfonden och hjälpa till att sprida information om strejken på sociala medier och till folk du känner. Under själva strejken kan du hjälpa de som strejkar genom att uppmärksamma andra när det går på kontrollanter och vara väldigt långsam när du får din biljett kontrollerad.</p>
                 <h3>Borde inte kollektivtrafiken vara gratis?</h3>
                 <p>Ja! Biljettstrejk 2027 kräver att SL-korten ligger kvar på samma prisnivå eftersom det är något vi tror nästan alla kan ställa sig bakom. Samtidigt tror vi att det är ett nödvändigt steg mot en helt avgiftsfri kollektivtrafik som är tillgänglig för alla.</p>
             </div>
-            <div class=footer>
-                <div style=margin-bottom:24px class=stripes aria-hidden=true></div>
+            <div class="footer">
+                <div style="margin-bottom: 24px" class="stripes" aria-hidden="true"></div>
             </div>
         </section>
-        <section id=contact>
-            <div id=contact-content-box>
+        <section id="contact">
+            <div id="contact-content-box">
                 <p>Gjord med kärlek av</p>
-                <img src=/aaa-logo.57589fdf.svg alt="Allt åt alla">
-                <p style=font-size:max(.9rem,min(2vw,1rem))>Biljettstrejk 2027 drivs av Allt åt alla, ett politiskt förbund som finns i Stockholm, Malmö, Göteborg, Uppsala och Jönköping. Genom långsiktigt arbete med fokus på vardagslivets konflikter vill vi skapa ett klasslöst samhälle som utgår från principen: av var och en efter förmåga, åt var och en efter behov.</p>
-                <a style="margin-top: 1rem" href=./gdpr>GDPR-policy</a>
-                <p>Kontakt: <a href=mailto:stockholm@alltatalla.se>stockholm@alltatalla.se</a></p>
-                <p>Om förbundet <a href=https://alltatalla.se/forbundet/ target=_blank>Allt åt alla</a></p>
+                <img src="/aaa-logo.4a835719.svg" alt="Allt åt alla">
+                <p style="font-size: clamp(.9rem, 2vw, 1rem)">Biljettstrejk 2027 drivs av Allt åt alla, ett politiskt förbund som finns i Stockholm, Malmö, Göteborg, Uppsala och Jönköping. Genom långsiktigt arbete med fokus på vardagslivets konflikter vill vi skapa ett klasslöst samhälle som utgår från principen: av var och en efter förmåga, åt var och en efter behov.</p>
+                <a style="margin-top: 1rem" href="./gdpr">GDPR-policy</a>
+                <p>Kontakt: <a href="mailto:stockholm@alltatalla.se">stockholm@alltatalla.se</a></p>
+                <p>Om förbundet <a href="https://alltatalla.se/forbundet/" target="_blank">Allt åt alla</a></p>
             </div>
         </section>
     </main>
 
 
+</body></html>
