@@ -807,11 +807,11 @@ How does this work?
             navBar.style.backgroundColor = "var(--blue)";
             return;
         }
-        if (sectionVisibillity["help-out"] === true) {
+        if (sectionVisibillity["why"] === true) {
             navBar.style.backgroundColor = "var(--green)";
             return;
         }
-        if (sectionVisibillity["why"] === true) {
+        if (sectionVisibillity["help-out"] === true) {
             navBar.style.backgroundColor = "var(--blue)";
             return;
         }

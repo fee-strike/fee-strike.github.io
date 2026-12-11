@@ -81,38 +81,24 @@ section .stripes {
   text-align: unset;
 }
 
-#start-content-box {
-  margin-bottom: 1vh;
-}
-
 #join {
   background-color: var(--blue);
 }
 
-#help-out {
-  background-color: var(--green);
-}
-
-#help-out h3 {
-  padding: 2pt;
-}
-
-#help-out-content-box {
-  place-self: center;
-  width: 650px;
-}
-
 #why {
-  background-color: var(--blue);
+  background-color: var(--green);
 }
 
 #why h3 {
   padding: 2pt;
 }
 
-#why-content-box {
-  place-self: center;
-  width: 650px;
+#help-out {
+  background-color: var(--blue);
+}
+
+#help-out h3 {
+  padding: 2pt;
 }
 
 #faq {
@@ -123,11 +109,6 @@ section .stripes {
   text-align: unset;
   font-size: clamp(1.5rem, 5vw, 1.5rem);
   font-weight: 700;
-}
-
-#faq-content-box {
-  place-self: center;
-  width: 650px;
 }
 
 #contact {
