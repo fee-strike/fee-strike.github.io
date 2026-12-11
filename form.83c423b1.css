@@ -11,8 +11,8 @@ body {
 
 main {
   background-color: var(--blue);
-  padding-left: var(--x-padding);
-  padding-right: var(--x-padding);
+  padding-left: var(--min-prose-padding);
+  padding-right: var(--min-prose-padding);
   flex-direction: column;
   flex-grow: 1;
   flex-basis: 0;
@@ -33,13 +33,11 @@ main {
 }
 
 form {
-  color: #fff;
   flex-direction: column;
   justify-content: space-evenly;
   place-self: center;
   gap: 1vh;
   width: 650px;
-  font-family: Work Sans;
   display: flex;
 }
 
@@ -54,7 +52,6 @@ form {
   border-radius: 100px;
   margin-top: 2vh;
   padding: 7px;
-  font-family: Work Sans;
 }
 
 @media screen and (width <= 700px) and (orientation: portrait) {
@@ -88,10 +85,8 @@ p {
 
 .stripes {
   width: 100vw;
-  height: 72px;
   margin-top: 24px;
   margin-bottom: 24px;
-  margin-left: calc(0px - var(--x-padding));
-  background: url("stripes.6f1f3f00.svg");
+  margin-left: calc(0px - var(--min-prose-padding));
 }
 /*# sourceMappingURL=form.83c423b1.css.map */

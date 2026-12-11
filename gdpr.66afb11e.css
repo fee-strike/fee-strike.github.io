@@ -11,8 +11,8 @@ body {
 
 main {
   background-color: var(--green);
-  padding-left: var(--x-padding);
-  padding-right: var(--x-padding);
+  padding-left: var(--min-prose-padding);
+  padding-right: var(--min-prose-padding);
   flex-direction: column;
   flex-grow: 1;
   flex-basis: 0;
@@ -74,21 +74,15 @@ ul {
 }
 
 li {
-  color: #fff;
   font-optical-sizing: auto;
   margin-bottom: 12px;
-  font-family: Work Sans, sans-serif;
   font-size: clamp(1.2rem, 3vw, 1.2rem);
   font-style: normal;
   font-weight: 400;
 }
 
 .stripes {
-  width: 100vw;
-  height: 72px;
   margin-top: 24px;
   margin-bottom: 24px;
-  margin-left: calc(0px - var(--x-padding));
-  background: url("stripes.6f1f3f00.svg");
 }
 /*# sourceMappingURL=gdpr.66afb11e.css.map */
